@@ -1,6 +1,6 @@
 00dfc5f3bad88e23da0dc02005ddf675  .zenodo.json
 568b81f05b145bade0688bb31f8bc4d0  LICENSE
-ce5e2d62128a8457b9b2f1861748fa43  README.md
+86e175dd74894b17607375d28f6daf84  README.md
 04a319ea84b595563487d75d5d257c5f  calculations/01_yakinsama/S60_e080k112/out/S60_e080k112.save/data-file-schema.xml.gz
 84bf10df3c9fd67aabf58c339c111071  calculations/01_yakinsama/S60_e080k112/run.in
 69ccd5079689c8e5a5110b43f03dcb61  calculations/01_yakinsama/S60_e080k112/run.out.gz
@@ -703,6 +703,7 @@ a36e0e7be44a4706a4446005245d8ab9  calculations/04_elek/V1P0/proj.out.gz
 bb9033fec2bfdd23762902b790bb6dea  data/z4_elf.tgz
 2d8ceb5e73d801159bb2af12c96a4d12  data/z4_pdos.csv
 2be46e59201992d84cf942c6f9e49134  data/zn_eint.log
+4c88ca1547de9d582e68212790a6f11b  data/zn_elf_tr2.csv
 0b458ca0e5ef4f921a08ade8d30d0b91  data/zn_gap_sp_k223_rerun.log
 4805eaa0dac6ea702def509096f9815d  data/zn_gap_z2.log
 918136ad11b06fac78d01f0e0c8dbf48  data/zn_gap_z3.log
@@ -721,6 +722,7 @@ a3a0920c390b5955d9b745ecba51be39  reference/O2.out.gz
 de4b838aae4eae72086b8915b9eee31f  scripts/figures/fig3_pdos.py
 5408b8986df87dc0c2986d5a0fc1dfc7  scripts/figures/fig4_elf_map.py
 fb354458ab946107ce44fe7c3ad570a2  scripts/figures/figS1_elf_profile.py
+6c5cd051f73ad970eba7a9040867c337  scripts/figures/figS2_elf_tr2.py
 78bf13e5a10baed2479c7cad39cd3af8  scripts/jobs/job_z2a.sh
 9db704ce42ed2401a6e6ca37ebd35f94  scripts/jobs/job_z2b.sh
 5a5105c3e77902be4c8ac71daf0b5f7f  scripts/jobs/job_z2c.sh

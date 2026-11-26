@@ -40,6 +40,7 @@ All `.out` and XML files are gzip-compressed; input files are plain text. Wavefu
 | Table 5: Löwdin 6s populations, ratio r, Bi 6s weight above the CBM, PAW gaps | `calculations/04_elek/*/proj.out.gz`, PDOS files; `data/zn_z4_oku_rerun.log` | `scripts/zn_z4.py oku` |
 | Fig. 3: Bi 6s PDOS | `data/z4_pdos.csv` | `scripts/zn_z4.py oku`; figure `scripts/figures/fig3_pdos.py` |
 | Fig. 4 and Fig. S1: ELF map and line profiles | `data/z4_elf.tgz` (Gaussian cube files) | figures `scripts/figures/fig4_elf_map.py`, `scripts/figures/figS1_elf_profile.py` |
+| Section 3.6, Table S2, Fig. S2: radial-profile ELF descriptor (prominence) of all 38 Bi sites, all mask/bin settings | `data/zn_elf_tr2.csv` | `scripts/figures/figS2_elf_tr2.py` (reads `data/z4_elf.tgz`) |
 | Eqs. (2)–(3): O₂ reference energy | `reference/O2.out.gz` | — |
 
 `scripts/check_numbers.py` recomputes the energy and geometry numbers of Sections 3.2–3.5 directly from `data/zn_veri.csv`:
