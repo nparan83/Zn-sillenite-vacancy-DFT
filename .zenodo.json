@@ -1,0 +1,21 @@
+{
+  "title": "Data and code for: Oxygen-vacancy chemistry of zinc sillenite Bi38ZnO58 from first principles",
+  "upload_type": "dataset",
+  "description": "Quantum ESPRESSO 7.2 inputs and outputs, derived data files and analysis/plotting scripts for N. Paran, Oxygen-vacancy chemistry of zinc sillenite Bi38ZnO58 from first principles (submitted). Calculations: PBE, SG15 ONCV pseudopotentials (80/320 Ry; stresses 90/360 Ry), 97-99-atom supercells (H cell, P3; T cell, I222), all symmetry-inequivalent B+B' vacancy pairs and representatives of every competing class; PAW (pslibrary 1.0.0) projected DOS and Löwdin populations; ELF. README.md maps every table and figure to its data file and script.",
+  "creators": [
+    {
+      "name": "Paran, Nejdet",
+      "affiliation": "Erciyes University, Faculty of Science, Department of Physics, Kayseri, Türkiye",
+      "orcid": "0000-0003-0317-0438"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "sillenite",
+    "Bi38ZnO58",
+    "oxygen vacancy",
+    "density functional theory",
+    "electron localization function",
+    "Quantum ESPRESSO"
+  ]
+}
