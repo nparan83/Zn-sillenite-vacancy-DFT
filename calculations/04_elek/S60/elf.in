@@ -1,0 +1,6 @@
+&INPUTPP
+  prefix='nc_S60', outdir='./out', filplot='elf.dat', plot_num=8
+/
+&PLOT
+  nfile=1, filepp(1)='elf.dat', weight(1)=1.0, iflag=3, output_format=6, fileout='S60_elf.cube'
+/

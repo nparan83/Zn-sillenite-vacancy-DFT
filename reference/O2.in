@@ -1,0 +1,20 @@
+&CONTROL
+  calculation='scf', prefix='O2', outdir='./out_O2', pseudo_dir='/arf/scratch/nparan/Bi25FeO39/00_pseudo'
+  tprnfor=.true.
+/
+&SYSTEM
+  ibrav=1, celldm(1)=26.4562, nat=2, ntyp=1
+  ecutwfc=80.0, ecutrho=320.0
+  nspin=2, starting_magnetization(1)=1.0
+  tot_magnetization=2.0
+  occupations='smearing', smearing='gaussian', degauss=0.002
+/
+&ELECTRONS
+  conv_thr=1.0d-8, mixing_beta=0.3, electron_maxstep=300
+/
+ATOMIC_SPECIES
+  O  15.999  O_ONCV_PBE-1.0.upf
+ATOMIC_POSITIONS (angstrom)
+  O  0.000000  0.000000  0.000000
+  O  0.000000  0.000000  1.230000
+K_POINTS gamma

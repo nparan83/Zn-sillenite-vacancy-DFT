@@ -1,0 +1,5 @@
+&PROJWFC
+  prefix='paw_V1P0', outdir='./out'
+  ngauss=0, degauss=0.01, DeltaE=0.02, Emin=-25.0, Emax=15.0
+  filpdos='paw_V1P0'
+/

@@ -1,0 +1,8 @@
+BB2   [r3] E -7417.74032500 Ry | Fmax 0.00041
+S60   [r3] E -7481.35292575 Ry | Fmax 0.00025
+V1P0  [sp] E -7449.55199953 Ry | Fmax 0.00094
+V1Q1  [r3] E -7449.54535035 Ry | Fmax 0.00036
+E_int(O10a) = E(BB2) + E(S60) - E(V1P0) - E(V1Q1) = +0.0558 eV  (O12b esigi |E_int| >= 0.10)
+E_f1(V1P0) = -0.0571 eV ; E_f2(V1P0 -> BB2) = +0.0891 eV
+E_f1(V1Q1) = +0.0334 eV ; E_f2(V1Q1 -> BB2) = -0.0013 eV
+E_f(2V_O, BB2) = +0.0320 eV | O-rich, PBE O2 duzeltmesi yok -> mutlak isaret YORUMLANMAZ (O10)

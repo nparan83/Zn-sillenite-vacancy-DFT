@@ -1,0 +1,59 @@
+== (1) Radaev 1991 (Bi,Zn) geometri kontrolu, a = 10.207 A ==
+Zn-O(3): 1.9466 1.9466 1.9466 1.9466   (makale 1.947(2))
+x(Bi_M) = -0.0200: kayma 0.3536 A | Bi_M-O(3): 1.5931 2.0912 2.0912 2.0912 | O-Bi-O 98.9   (makale: kayma 0.364, 3 x 2.091(6), 98.9)
+x(Bi_M) = -0.0206: kayma 0.3642 A | Bi_M-O(3): 1.5825 2.0963 2.0963 2.0963 | O-Bi-O 98.6   (makale: kayma 0.364, 3 x 2.091(6), 98.9)
+Bi(24f) z = 0.01379: 2.0657(O1) 2.2219(O2) 2.2510(O1) 2.5634(O3) 2.6234(O1) 3.1214(O1) 3.1882(O1)
+Bi(24f) z = 0.13792: 1.4309(O2) 1.8780(O1) 2.2963(O1) 2.5657(O1) 3.3735(O3) 3.4484(O3) 3.5137(O1)
+   makale Tablo 3 (Bi,Zn): 2.0657 2.2219 2.2509 2.5634 2.6233
+q(O3) = 0.83 -> 4q = 3.32 O(3)/tetrahedron; Bi38ZnO58 modeli: 10/12 = 0.8333
+
+== (2) bcc orgusunun indeks-3 alt orguleri (3 ilkel hucre = 3 M sitesi) ==
+sinif (cokluk 6): indirgenmis |a| 8.84 8.84 22.25 A, acilar 97.6 97.6 109.5 | ayni-tur M goruntusu/komsu: 8.84 A: 4/8 10.21 A: 2/6 14.44 A: 2/12
+   ornek vektorler (a biriminde): (-0.5 0.5 0.5) ; (0.5 -0.5 0.5) ; (1.5 1.5 -0.5)
+sinif (cokluk 4): indirgenmis |a| 8.84 14.43 14.43 A, acilar 60.0 90.0 90.0 | ayni-tur M goruntusu/komsu: 8.84 A: 2/8 10.21 A: 0/6 14.44 A: 6/12
+   ornek vektorler (a biriminde): (-0.5 0.5 0.5) ; (0 -1 1) ; (1 0 1)
+sinif (cokluk 3): indirgenmis |a| 10.21 10.21 16.93 A, acilar 107.5 107.5 90.0 | ayni-tur M goruntusu/komsu: 8.84 A: 0/8 10.21 A: 4/6 14.44 A: 4/12
+   ornek vektorler (a biriminde): (0 0 1) ; (0 1 0) ; (-1.5 -0.5 -0.5)
+toplam alt orgu: 13
+
+== (3) O60 -> O58 bosluk cifti sayimi ==
+
+-- hucre H (heksagonal, c || [111]; a_h = sqrt2 a, c = sqrt3 a/2) --
+O60 (Bi38ZnO60, 99 atom): uzay grubu P3 (#143), 3 islem; indirgenmis hucre |a| 8.84 14.43 14.43 A
+tek bosluk (O59) yorungeleri: A: 2 (cokluk 1+3) | B: 4 (cokluk 1+3+1+3) | C(O1): 12 (cokluk 3+3+3+3+3+3+3+3+3+3+3+3) | C(O2): 6 (cokluk 1+3+1+3+1+3)
+   Bi_tet esdegerligi: Bi-I ve Bi-II esdeger DEGIL
+  A+A (ikisi Zn tetrahedronunda)             :    2 esdegersiz konfig. (toplam    6 cift)
+  A+B                                        :   12 esdegersiz konfig. (toplam   32 cift)
+  A+C                                        :   66 esdegersiz konfig. (toplam  192 cift)
+  B+B (ayni Bi_tet)                          :    4 esdegersiz konfig. (toplam   12 cift)
+  B+B' (iki ayri Bi_tet = Radaev modeli)     :    6 esdegersiz konfig. (toplam   16 cift)
+  B+C (kafes)                                :  132 esdegersiz konfig. (toplam  384 cift)
+  C+C                                        :  378 esdegersiz konfig. (toplam 1128 cift)
+  toplam cift 1770 = C(60,2) OK; esdegersiz toplam 600
+  B+B' ayrintisi (d_VV = bosluk-bosluk uzakligi; aci_uu = iki yalin cift yonu arasi; aci_1, aci_2 = her yalin ciftin Bi_tet-Bi_tet ekseniyle acisi):
+    d_VV  6.508 A  cokluk  3  aci_uu  109.5  aci_1   70.5  aci_2    0.0
+    d_VV  6.508 A  cokluk  3  aci_uu  109.5  aci_1   70.5  aci_2  109.5
+    d_VV  6.508 A  cokluk  3  aci_uu  109.5  aci_1   70.5  aci_2  109.5
+    d_VV  8.271 A  cokluk  3  aci_uu  109.5  aci_1  109.5  aci_2   70.5
+    d_VV  8.840 A  cokluk  1  aci_uu    0.0  aci_1  109.5  aci_2   70.5
+    d_VV  8.840 A  cokluk  3  aci_uu    0.0  aci_1   70.5  aci_2  109.5
+
+-- hucre T (bct ilkel: a, a, (1/2,1/2,3/2)a) --
+O60 (Bi38ZnO60, 99 atom): uzay grubu I222 (#23), 4 islem; indirgenmis hucre |a| 10.21 10.21 16.93 A
+tek bosluk (O59) yorungeleri: A: 1 (cokluk 4) | B: 2 (cokluk 4+4) | C(O1): 9 (cokluk 4+4+4+4+4+4+4+4+4) | C(O2): 3 (cokluk 4+4+4)
+   Bi_tet esdegerligi: Bi-I ve Bi-II SIMETRIYLE ESDEGER
+  A+A (ikisi Zn tetrahedronunda)             :    3 esdegersiz konfig. (toplam    6 cift)
+  A+B                                        :    8 esdegersiz konfig. (toplam   32 cift)
+  A+C                                        :   48 esdegersiz konfig. (toplam  192 cift)
+  B+B (ayni Bi_tet)                          :    4 esdegersiz konfig. (toplam   12 cift)
+  B+B' (iki ayri Bi_tet = Radaev modeli)     :    6 esdegersiz konfig. (toplam   16 cift)
+  B+C (kafes)                                :   96 esdegersiz konfig. (toplam  384 cift)
+  C+C                                        :  300 esdegersiz konfig. (toplam 1128 cift)
+  toplam cift 1770 = C(60,2) OK; esdegersiz toplam 465
+  B+B' ayrintisi (d_VV = bosluk-bosluk uzakligi; aci_uu = iki yalin cift yonu arasi; aci_1, aci_2 = her yalin ciftin Bi_tet-Bi_tet ekseniyle acisi):
+    d_VV  6.508 A  cokluk  2  aci_uu  109.5  aci_1    0.0  aci_2   70.5
+    d_VV  6.508 A  cokluk  2  aci_uu  109.5  aci_1    0.0  aci_2   70.5
+    d_VV  6.508 A  cokluk  4  aci_uu  109.5  aci_1    0.0  aci_2   70.5
+    d_VV  8.271 A  cokluk  2  aci_uu  109.5  aci_1   70.5  aci_2  109.5
+    d_VV  8.271 A  cokluk  2  aci_uu  109.5  aci_1   70.5  aci_2  109.5
+    d_VV  8.840 A  cokluk  4  aci_uu    0.0  aci_1    0.0  aci_2  180.0

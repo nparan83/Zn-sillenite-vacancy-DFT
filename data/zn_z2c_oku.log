@@ -1,0 +1,21 @@
+X1_e080k222 JD 1 nk  4 nsym 3 E -7417.40409108 P  -3.89 F 0.50340 wall  14.3 dk
+X2_e080k222 JD 1 nk  4 nsym 3 E -7417.29370934 P   1.22 F 0.44002 wall  15.0 dk
+   dE(X2-X1) k222 = +1.5018 eV
+X1_e080k223 JD 1 nk  4 nsym 3 E -7417.40472792 P  -3.91 F 0.50319 wall  14.3 dk
+X2_e080k223 JD 1 nk  4 nsym 3 E -7417.29298200 P   1.26 F 0.43967 wall  14.7 dk
+   dE(X2-X1) k223 = +1.5204 eV
+X1_e080k224 JD 1 nk  6 nsym 3 E -7417.40468599 P  -3.92 F 0.50317 wall  21.3 dk
+X2_e080k224 JD 1 nk  6 nsym 3 E -7417.29289243 P   1.25 F 0.43998 wall  22.0 dk
+   dE(X2-X1) k224 = +1.5210 eV
+X1_e080k333 JD 1 nk  8 nsym 3 E -7417.40475039 P  -3.91 F 0.50318 wall  28.3 dk
+X2_e080k333 JD 1 nk  8 nsym 3 E -7417.29279402 P   1.26 F 0.43984 wall  30.0 dk
+   dE(X2-X1) k333 = +1.5232 eV
+X1_e080k334 JD 1 nk 11 nsym 3 E -7417.40479880 P  -3.90 F 0.50316 wall  42.3 dk
+X2_e080k334 JD 1 nk 11 nsym 3 E -7417.29279024 P   1.27 F 0.44026 wall  43.6 dk
+   dE(X2-X1) k334 = +1.5240 eV
+O3 k223 -> k224: dE/atom(X1) -0.006 meV GECTI | d[dE(X2-X1)] -0.6 meV GECTI
+O3 k223 -> k333: dE/atom(X1) +0.003 meV GECTI | d[dE(X2-X1)] -2.9 meV GECTI
+O3 k333 -> k334: dE/atom(X1) +0.007 meV GECTI | d[dE(X2-X1)] -0.7 meV GECTI
+O3 k224 -> k334: dE/atom(X1) +0.016 meV GECTI | d[dE(X2-X1)] -2.9 meV GECTI
+O4 ZnO (ref e160): e100 +2.931 meV/atom KALDI | e120 +0.449 meV/atom GECTI | e140 +0.297 meV/atom GECTI
+Z2c yeni kosumlar toplam wall 3.12 sa x 56 = 174.9 c-saat

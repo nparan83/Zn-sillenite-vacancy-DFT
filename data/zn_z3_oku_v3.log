@@ -1,0 +1,83 @@
+ad    sinif bosluk JD BF adim  pr         E_rel(Ry)       P        F      sa | E_sp_k223(Ry)         Fmax  nk   sp_dk
+S60   O60   -       1  1   52   1    -7481.34080567    4.60  0.00059    4.72 |    -7481.35278019  0.00109   4    14.6 Ftot 0.00603
+BB1   B+B'  P0+Q0   1  1   51   1    -7417.72891024   -0.64  0.00052    4.43 |    -7417.73797663  0.00096   4    14.0 Ftot 0.00450
+BB2   B+B'  P0+Q1   1  1   79   1    -7417.73210680   -0.69  0.00047    6.82 | -
+BB3   B+B'  P1+Q0   1  1   54   1    -7417.71063581   -1.77  0.00060    4.78 | -
+BB4   B+B'  P1+Q1   1  1   53   1    -7417.72664171   -1.19  0.00057    4.68 | -
+BB5   B+B'  P1+Q2   1  1   75   1    -7417.71812993   -1.41  0.00063    6.57 | -
+BB6   B+B'  P1+Q3   1  1   66   1    -7417.72367413   -1.56  0.00057    5.78 | -
+BS1   B+B   P0+P1   1  1  145   1    -7417.64746672    1.82  0.00063   13.02 | -
+AB1   A+B   Z0+P0   1  1  104   1    -7417.67476853    2.82  0.00060    9.05 |    -7417.68463737  0.00151   4    14.4 Ftot 0.00553
+BC1   B+C   P0+C0   1  1   99   1    -7417.65231041   -2.38  0.00053    8.77 | -
+toplam wall 69.33 sa x 56 = 3882.6 c-saat (sacct ile teyit et)
+ON SIRALAMA (k112 relaks enerjisi; TABLOYA GIRMEZ): BB2 +0.0000 | BB1 +0.0435 | BB4 +0.0744 | BB6 +0.1147 | BB5 +0.1902 | BB3 +0.2921 | AB1 +0.7801 | BC1 +1.0857 | BS1 +1.1516
+O58 Delta E (sp_k223, en dusuge gore; yalniz K1 + sp JD):
+  BB1  B+B'   +0.0000 eV | O3b Fmax 0.00096 Ry/b (Total 0.00450) GECTI
+  AB1  A+B    +0.7257 eV | O3b Fmax 0.00151 Ry/b (Total 0.00553) KALDI -> k223 relaksa devam
+O6: en dusuk BB1 (B+B'); B+B' disi en dusuk AB1 +0.7257 eV (esik 0.10)
+O8: 1/6 B+B' hazir -> degerlendirilmedi
+O3c S60 k223 -> k224: +0.9 meV/hucre GECTI (esik 5)
+O3c S60 k223 -> k333: -0.5 meV/hucre GECTI (esik 5)
+geometri (relaks sonu; olcek x0.9828; O7: kayma 0.336-0.372 A, O(3) ort 1.889-2.005 A):
+  S60  [bir] Bi_tet kayma - | ort olcekli - | O(3)-2a ort 2.029 (olcekli 1.994, n=12)
+  S60  [iki] Bi_tet kayma - | ort olcekli - | O(3)-2a ort 2.029 (olcekli 1.994, n=12)
+  S60  BiI  5 yakin O 2.025 2.036 2.036 2.036 3.375 | 3 yakin O-Bi-O ort 109.8 | h(O3 duzlemi) 0.665 A
+  S60  BiII 5 yakin O 2.030 2.030 2.030 2.034 3.367 | 3 yakin O-Bi-O ort 110.4 | h(O3 duzlemi) 0.644 A
+  S60  Zn yer degistirme (kafese gore) |d| 0.026 A, Z-bosluk yonunde +nan A
+  S60  Zn-O 2.021 2.021 2.021 2.025 3.341 | <2.3 A: 4 bag, olcekli ort 1.987
+  BB1  [bir] Bi_tet kayma +0.271 +0.141 | ort olcekli 0.203 | O(3)-2a ort 2.022 (olcekli 1.988, n=10)
+  BB1  [iki] Bi_tet kayma +0.207 +0.077 | ort olcekli 0.140 | O(3)-2a ort 2.039 (olcekli 2.004, n=10)
+  BB1  BiI  5 yakin O 2.120 2.120 2.120 3.200 3.200 | 3 yakin O-Bi-O ort 97.7 | h(O3 duzlemi) 1.046 A
+  BB1  BiII 5 yakin O 2.114 2.114 2.114 3.256 3.256 | 3 yakin O-Bi-O ort 98.7 | h(O3 duzlemi) 1.020 A
+  BB1  Zn yer degistirme (kafese gore) |d| 0.064 A, Z-bosluk yonunde +nan A
+  BB1  Zn-O 2.016 2.020 2.020 2.020 3.308 | <2.3 A: 4 bag, olcekli ort 1.984
+  BB2  [bir] Bi_tet kayma +0.228 +0.265 | ort olcekli 0.242 | O(3)-2a ort 2.011 (olcekli 1.976, n=10)
+  BB2  [iki] Bi_tet kayma +0.181 +0.253 | ort olcekli 0.214 | O(3)-2a ort 2.018 (olcekli 1.984, n=10)
+  BB2  BiI  5 yakin O 2.117 2.118 2.124 3.210 3.251 | 3 yakin O-Bi-O ort 98.6 | h(O3 duzlemi) 1.025 A
+  BB2  BiII 5 yakin O 2.110 2.113 2.115 3.230 3.246 | 3 yakin O-Bi-O ort 98.7 | h(O3 duzlemi) 1.020 A
+  BB2  Zn yer degistirme (kafese gore) |d| 0.056 A, Z-bosluk yonunde +nan A
+  BB2  Zn-O 2.010 2.012 2.014 2.018 3.258 | <2.3 A: 4 bag, olcekli ort 1.979
+  BB3  [bir] Bi_tet kayma +0.220 +0.180 | ort olcekli 0.196 | O(3)-2a ort 2.026 (olcekli 1.991, n=10)
+  BB3  [iki] Bi_tet kayma +0.254 +0.150 | ort olcekli 0.198 | O(3)-2a ort 2.025 (olcekli 1.990, n=10)
+  BB3  BiI  5 yakin O 2.096 2.125 2.126 3.141 3.260 | 3 yakin O-Bi-O ort 99.0 | h(O3 duzlemi) 1.012 A
+  BB3  BiII 5 yakin O 2.106 2.108 2.120 3.227 3.235 | 3 yakin O-Bi-O ort 99.4 | h(O3 duzlemi) 1.001 A
+  BB3  Zn yer degistirme (kafese gore) |d| 0.041 A, Z-bosluk yonunde +nan A
+  BB3  Zn-O 2.016 2.027 2.027 2.032 3.331 | <2.3 A: 4 bag, olcekli ort 1.991
+  BB4  [bir] Bi_tet kayma +0.196 +0.274 | ort olcekli 0.231 | O(3)-2a ort 2.014 (olcekli 1.980, n=10)
+  BB4  [iki] Bi_tet kayma +0.201 +0.278 | ort olcekli 0.236 | O(3)-2a ort 2.013 (olcekli 1.978, n=10)
+  BB4  BiI  5 yakin O 2.104 2.118 2.126 3.234 3.253 | 3 yakin O-Bi-O ort 98.4 | h(O3 duzlemi) 1.028 A
+  BB4  BiII 5 yakin O 2.103 2.116 2.119 3.200 3.205 | 3 yakin O-Bi-O ort 97.4 | h(O3 duzlemi) 1.050 A
+  BB4  Zn yer degistirme (kafese gore) |d| 0.021 A, Z-bosluk yonunde +nan A
+  BB4  Zn-O 2.012 2.023 2.025 2.027 3.307 | <2.3 A: 4 bag, olcekli ort 1.987
+  BB5  [bir] Bi_tet kayma +0.196 +0.272 | ort olcekli 0.230 | O(3)-2a ort 2.015 (olcekli 1.980, n=10)
+  BB5  [iki] Bi_tet kayma +0.237 +0.206 | ort olcekli 0.218 | O(3)-2a ort 2.018 (olcekli 1.984, n=10)
+  BB5  BiI  5 yakin O 2.104 2.121 2.125 3.147 3.290 | 3 yakin O-Bi-O ort 99.1 | h(O3 duzlemi) 1.011 A
+  BB5  BiII 5 yakin O 2.102 2.111 2.117 3.202 3.300 | 3 yakin O-Bi-O ort 98.7 | h(O3 duzlemi) 1.018 A
+  BB5  Zn yer degistirme (kafese gore) |d| 0.082 A, Z-bosluk yonunde +nan A
+  BB5  Zn-O 2.011 2.017 2.023 2.026 3.235 | <2.3 A: 4 bag, olcekli ort 1.984
+  BB6  [bir] Bi_tet kayma +0.242 +0.299 | ort olcekli 0.266 | O(3)-2a ort 2.006 (olcekli 1.972, n=10)
+  BB6  [iki] Bi_tet kayma +0.303 +0.287 | ort olcekli 0.290 | O(3)-2a ort 2.001 (olcekli 1.967, n=10)
+  BB6  BiI  5 yakin O 2.104 2.118 2.130 3.203 3.240 | 3 yakin O-Bi-O ort 98.8 | h(O3 duzlemi) 1.019 A
+  BB6  BiII 5 yakin O 2.104 2.112 2.121 3.174 3.217 | 3 yakin O-Bi-O ort 98.3 | h(O3 duzlemi) 1.029 A
+  BB6  Zn yer degistirme (kafese gore) |d| 0.061 A, Z-bosluk yonunde +nan A
+  BB6  Zn-O 2.011 2.018 2.020 2.028 3.297 | <2.3 A: 4 bag, olcekli ort 1.984
+  BS1  [bir] Bi_tet kayma - | ort olcekli - | O(3)-2a ort 2.129 (olcekli 2.092, n=10)
+  BS1  [iki] Bi_tet kayma - | ort olcekli - | O(3)-2a ort 2.133 (olcekli 2.096, n=10)
+  BS1  BiI  5 yakin O 2.081 2.088 2.138 3.483 3.577 | 3 yakin O-Bi-O ort 95.0 | h(O3 duzlemi) 1.095 A
+  BS1  BiII 5 yakin O 2.192 2.195 2.218 2.605 3.039 | 3 yakin O-Bi-O ort 101.1 | h(O3 duzlemi) 0.995 A
+  BS1  Zn yer degistirme (kafese gore) |d| 0.099 A, Z-bosluk yonunde +nan A
+  BS1  Zn-O 2.016 2.023 2.027 2.030 3.332 | <2.3 A: 4 bag, olcekli ort 1.989
+  AB1  [bir] Bi_tet kayma +0.220 | ort olcekli 0.216 | O(3)-2a ort 2.128 (olcekli 2.091, n=10)
+  AB1  [iki] Bi_tet kayma +0.914 | ort olcekli 0.898 | O(3)-2a ort 2.083 (olcekli 2.047, n=10)
+  AB1  BiI  5 yakin O 2.124 2.124 2.124 3.129 3.129 | 3 yakin O-Bi-O ort 98.1 | h(O3 duzlemi) 1.039 A
+  AB1  BiII 5 yakin O 2.265 2.279 2.279 2.279 3.185 | 3 yakin O-Bi-O ort 109.6 | h(O3 duzlemi) 0.753 A
+  AB1  Zn yer degistirme (kafese gore) |d| 0.694 A, Z-bosluk yonunde -0.694 A
+  AB1  Zn-O 1.947 1.947 1.947 2.335 3.716 | <2.3 A: 3 bag, olcekli ort 1.914
+  BC1  [bir] Bi_tet kayma +0.194 | ort olcekli 0.190 | O(3)-2a ort 2.175 (olcekli 2.138, n=11)
+  BC1  [iki] Bi_tet kayma +0.091 | ort olcekli 0.090 | O(3)-2a ort 2.191 (olcekli 2.153, n=11)
+  BC1  BiI  5 yakin O 2.125 2.125 2.125 3.203 3.203 | 3 yakin O-Bi-O ort 98.9 | h(O3 duzlemi) 1.019 A
+  BC1  BiII 5 yakin O 2.145 2.145 2.145 3.104 3.104 | 3 yakin O-Bi-O ort 100.0 | h(O3 duzlemi) 1.001 A
+  BC1  Zn yer degistirme (kafese gore) |d| 0.102 A, Z-bosluk yonunde +nan A
+  BC1  Zn-O 2.001 2.029 2.029 2.029 3.336 | <2.3 A: 4 bag, olcekli ort 1.987
+O5 BB1 (90 Ry): P 2.40 kbar | asal gerilmeler -1.08 4.14 4.14 | asal fark 5.22 kbar -> KALDI (en dusuk O58)
+not: O7 geometri olcutu yalniz en dusuk O58 icin hukum verir; tum satirlar bilgi. [iki] referansi Zn yer degistirdiginde anlamsizdir.

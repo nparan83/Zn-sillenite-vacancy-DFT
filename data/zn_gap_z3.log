@@ -1,0 +1,10 @@
+AB1/sp_k223    nk  4 nelec  938 VBM-EF -0.780 CBM-EF +1.134 gap(sayim) +1.9145 eV | kismi-dolu 0 | maxocc 1.000
+BB1/sp_k223    nk  4 nelec  938 VBM-EF -1.087 CBM-EF +1.166 gap(sayim) +2.2524 eV | kismi-dolu 0 | maxocc 1.000
+BB2/sp_k223    nk  8 nelec  938 VBM-EF -1.113 CBM-EF +1.172 gap(sayim) +2.2848 eV | kismi-dolu 0 | maxocc 1.000
+BB3/sp_k223    nk  8 nelec  938 VBM-EF -1.090 CBM-EF +1.169 gap(sayim) +2.2587 eV | kismi-dolu 0 | maxocc 1.000
+BB4/sp_k223    nk  8 nelec  938 VBM-EF -1.099 CBM-EF +1.159 gap(sayim) +2.2578 eV | kismi-dolu 0 | maxocc 1.000
+BB5/sp_k223    nk  8 nelec  938 VBM-EF -1.097 CBM-EF +1.159 gap(sayim) +2.2567 eV | kismi-dolu 0 | maxocc 1.000
+BB6/sp_k223    nk  8 nelec  938 VBM-EF -1.093 CBM-EF +1.170 gap(sayim) +2.2632 eV | kismi-dolu 0 | maxocc 1.000
+BC1/sp_k223    nk  4 nelec  938 VBM-EF -1.021 CBM-EF +1.132 gap(sayim) +2.1526 eV | kismi-dolu 0 | maxocc 1.000
+BS1/sp_k223    nk  8 nelec  938 VBM-EF -0.934 CBM-EF +1.068 gap(sayim) +2.0021 eV | kismi-dolu 0 | maxocc 1.000
+S60/sp_k223    nk  4 nelec  950 VBM-EF -0.671 CBM-EF +0.348 gap(sayim) +1.0195 eV | kismi-dolu 0 | maxocc 1.000

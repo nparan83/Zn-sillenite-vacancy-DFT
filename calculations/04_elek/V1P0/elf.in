@@ -1,0 +1,6 @@
+&INPUTPP
+  prefix='nc_V1P0', outdir='./out', filplot='elf.dat', plot_num=8
+/
+&PLOT
+  nfile=1, filepp(1)='elf.dat', weight(1)=1.0, iflag=3, output_format=6, fileout='V1P0_elf.cube'
+/

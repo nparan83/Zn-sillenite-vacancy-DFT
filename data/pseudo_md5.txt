@@ -1,0 +1,13 @@
+22011b7b809d558952e96dd49e645449  /arf/scratch/nparan/SilenitB/00_pseudo/Bi_ONCV_PBE-1.0.upf
+72d1ce27118a804b21991278df924584  /arf/scratch/nparan/SilenitB/00_pseudo/Ga_ONCV_PBE-1.0.upf
+39f69ca9d3fedd83738352a2cbce5cbd  /arf/scratch/nparan/SilenitB/00_pseudo/Ge_ONCV_PBE-1.0.upf
+80a85145cbbb6f60b39549a50e3ff56c  /arf/scratch/nparan/SilenitB/00_pseudo/O_ONCV_PBE-1.0.upf
+2de5a83d12544a9ea852f39b88f19b1f  /arf/scratch/nparan/SilenitB/00_pseudo/Si_ONCV_PBE-1.0.upf
+a8e2ebc79ff4d105af59157f34c3251b  /arf/scratch/nparan/SilenitB/00_pseudo/Ti_ONCV_PBE-1.0.upf
+7156773e1c7e8ffd97f7419312722b02  /arf/scratch/nparan/SilenitB/00_pseudo/Zn_ONCV_PBE-1.0.upf
+266ded784ae3bc462508ed03f0f37963  /arf/scratch/nparan/SilenitB/00_pseudo/Bi.pbe-dn-kjpaw_psl.1.0.0.UPF
+b6829151066a59f02aff2b31c50f349a  /arf/scratch/nparan/SilenitB/00_pseudo/Ga.pbe-dnl-kjpaw_psl.1.0.0.UPF
+e99d9cef9b487d1ca56f5b95ecd0fd7a  /arf/scratch/nparan/SilenitB/00_pseudo/O.pbe-n-kjpaw_psl.1.0.0.UPF
+c608214d9520ac179f507641260889e3  /arf/scratch/nparan/SilenitB/00_pseudo/Zn.pbe-dnl-kjpaw_psl.1.0.0.UPF
+# O2 referansinin O dosyasi (/arf/scratch/nparan/Bi25FeO39/00_pseudo):
+80a85145cbbb6f60b39549a50e3ff56c  /arf/scratch/nparan/Bi25FeO39/00_pseudo/O_ONCV_PBE-1.0.upf
