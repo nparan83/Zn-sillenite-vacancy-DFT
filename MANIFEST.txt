@@ -722,7 +722,7 @@ a3a0920c390b5955d9b745ecba51be39  reference/O2.out.gz
 de4b838aae4eae72086b8915b9eee31f  scripts/figures/fig3_pdos.py
 5408b8986df87dc0c2986d5a0fc1dfc7  scripts/figures/fig4_elf_map.py
 fb354458ab946107ce44fe7c3ad570a2  scripts/figures/figS1_elf_profile.py
-6c5cd051f73ad970eba7a9040867c337  scripts/figures/figS2_elf_tr2.py
+9f72fbc1d9f48bee0ff724881022ccdc  scripts/figures/figS2_elf_tr2.py
 78bf13e5a10baed2479c7cad39cd3af8  scripts/jobs/job_z2a.sh
 9db704ce42ed2401a6e6ca37ebd35f94  scripts/jobs/job_z2b.sh
 5a5105c3e77902be4c8ac71daf0b5f7f  scripts/jobs/job_z2c.sh

@@ -73,5 +73,6 @@ for ax, y in zip(axs, ('S60', 'V1P0', 'BB2')):
     ax.plot(rc, PR[(y, 36)]['P'], color='#257de0', lw=1.4, label='Bi-I$_\\mathrm{tet}$'); ax.plot(rc, PR[(y, 37)]['P'], color='#f47230', lw=1.4, ls='--', label='Bi-II$_\\mathrm{tet}$')
     ax.set_title({'S60': 'O60 (S60)', 'V1P0': 'O59 (V1P0)', 'BB2': 'O58 (BB2)'}[y], fontsize=8.5); ax.set_xlabel('distance from Bi (Å)', fontsize=8); ax.tick_params(labelsize=7)
     ax.set_ylim(0, 1); [ax.spines[s_].set_visible(False) for s_ in ('top', 'right')]
-axs[0].set_ylabel('max unmasked ELF', fontsize=8); axs[0].legend(fontsize=6.5, frameon=False, loc='lower right')
-fig.tight_layout(); fig.savefig(f'{D}/FigS2_Zn_ELF_TR2.png', dpi=300); plt.show()
+axs[0].set_ylabel('max unmasked ELF', fontsize=8); h, l = axs[0].get_legend_handles_labels()
+fig.legend(h, l, fontsize=7, frameon=False, loc='upper center', ncol=3, bbox_to_anchor=(0.5, 1.0))
+fig.tight_layout(rect=(0, 0, 1, 0.9)); fig.savefig(f'{D}/FigS2_Zn_ELF_TR2.png', dpi=300); plt.show()
