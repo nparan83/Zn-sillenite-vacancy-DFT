@@ -1,0 +1,7 @@
+S60 bands (472, 473), 4 k points, weights [0.1666667, 0.3333333, 0.5, 1.0]
+O              p  0.587
+Bi-I           s  0.125
+Bi-II          s  0.125
+framework Bi   p  0.059
+O              s  0.019
+O 2p 0.587 | Bi_tet 6s 0.249 | framework Bi 0.059 | Zn 0.000

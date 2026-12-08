@@ -1,6 +1,7 @@
+ee0ddfac36a14ff01578b1a9fab32ed8  .gitignore
 00dfc5f3bad88e23da0dc02005ddf675  .zenodo.json
 568b81f05b145bade0688bb31f8bc4d0  LICENSE
-86e175dd74894b17607375d28f6daf84  README.md
+79e5a305dd1b72b6e20d70a5ac452684  README.md
 04a319ea84b595563487d75d5d257c5f  calculations/01_yakinsama/S60_e080k112/out/S60_e080k112.save/data-file-schema.xml.gz
 84bf10df3c9fd67aabf58c339c111071  calculations/01_yakinsama/S60_e080k112/run.in
 69ccd5079689c8e5a5110b43f03dcb61  calculations/01_yakinsama/S60_e080k112/run.out.gz
@@ -707,6 +708,9 @@ bb9033fec2bfdd23762902b790bb6dea  data/z4_elf.tgz
 0b458ca0e5ef4f921a08ade8d30d0b91  data/zn_gap_sp_k223_rerun.log
 4805eaa0dac6ea702def509096f9815d  data/zn_gap_z2.log
 918136ad11b06fac78d01f0e0c8dbf48  data/zn_gap_z3.log
+4dbfbecef253abaaea227359e9098597  data/zn_geo_tet.log
+a827d9823a8dbc2816d287b728e23aab  data/zn_pres.log
+4c2d919cc2e275f345f5bcbc6b41b713  data/zn_s60_band.log
 51a296e5689500e5887f24e11eea88c5  data/zn_veri.csv
 6c1b645fcb0347db460a761a99e1bf50  data/zn_z0.log
 f897475ef40b7f6f9481a5c37d7f4cb3  data/zn_z2_oku.log
@@ -714,6 +718,7 @@ f897475ef40b7f6f9481a5c37d7f4cb3  data/zn_z2_oku.log
 0e40e8a6c24c8b91cb658b4d1ab63668  data/zn_z3_oku.log
 599e8f1ccc94cdc97c0cc2e1603543a7  data/zn_z3_oku_v3.log
 828497344bb5e27879953959eae23f09  data/zn_z4_oku_rerun.log
+d66af9123e29864cdfdb1aff461df55a  docs/criteria.md
 623344dde604a06f478676fbcf81355c  reference/O2.in
 a3a0920c390b5955d9b745ecba51be39  reference/O2.out.gz
 749d33a0a6419b0f9700f7d7de1b28fa  scripts/check_numbers.py
@@ -732,6 +737,9 @@ de97a62b44293d9f244746ba23311d3c  scripts/jobs/job_z4.sh
 fa25c0319a8d40faadb6a011da0d88b5  scripts/zn_csv.py
 0429c6cc10e8c9d156a302f9449468e5  scripts/zn_eint.py
 f94e07db7ad2f578871edb24f5067dab  scripts/zn_gap.py
+bb91fedaa04567fa641a4239829812a3  scripts/zn_geo_tet.py
+58c863ce92df6acef86dcfeb9a2e54f8  scripts/zn_pres.py
+a5d9225161af05f482b000db9207f133  scripts/zn_s60_band.py
 9c8e813e39e5b58b73b570cf71b2b60b  scripts/zn_z0.py
 44b1f0d7b8642b6acc042e3c07997956  scripts/zn_z1.py
 64977c13341831ce43ebc3a682ad269b  scripts/zn_z2c.py

@@ -34,14 +34,18 @@ All `.out` and XML files are gzip-compressed; input files are plain text. Wavefu
 | Table 3, Fig. 1: energies of the O58 configurations (H cell) | `data/zn_veri.csv` (column `E_Ry`) | `scripts/zn_csv.py`; figure `scripts/figures/fig1_energies.py` |
 | Table 3: Kohn–Sham gaps; Section 3.1: gap of S60 | `data/zn_gap_sp_k223_rerun.log` (also `data/zn_gap_z3.log`) | `scripts/zn_gap.py` |
 | Table 4: energies in the T cell | `data/zn_veri.csv` | `scripts/zn_csv.py` |
-| Sections 3.1, 3.3: E(V1P0) − E(V1Q1), E_int (Eq. 1), formation energies | `data/zn_eint.log` | `scripts/zn_eint.py` |
+| Sections 3.1, 3.3: E(V1P0) − E(V1Q1), E_int (Eq. 1) | `data/zn_eint.log` | `scripts/zn_eint.py` |
 | Section 3.4: B+B′/A+B energy gap in both cells; BB1 − BB2 at the experimental lattice parameter | `data/zn_veri.csv` | `scripts/check_numbers.py` |
 | Section 3.5, Fig. 2: Bi_tet offset, O(3)–2a distance, umbrella geometry, Zn displacement, Boltzmann average | `data/zn_veri.csv`; per-site distances in `data/zn_z3_oku.log` | `scripts/zn_csv.py`, `scripts/check_numbers.py`; figure `scripts/figures/fig2_offset.py` |
 | Table 5: Löwdin 6s populations, ratio r, Bi 6s weight above the CBM, PAW gaps | `calculations/04_elek/*/proj.out.gz`, PDOS files; `data/zn_z4_oku_rerun.log` | `scripts/zn_z4.py oku` |
 | Fig. 3: Bi 6s PDOS | `data/z4_pdos.csv` | `scripts/zn_z4.py oku`; figure `scripts/figures/fig3_pdos.py` |
-| Fig. 4 and Fig. S1: ELF map and line profiles | `data/z4_elf.tgz` (Gaussian cube files) | figures `scripts/figures/fig4_elf_map.py`, `scripts/figures/figS1_elf_profile.py` |
-| Section 3.6, Table S2, Fig. S2: radial-profile ELF descriptor (prominence) of all 38 Bi sites, all mask/bin settings | `data/zn_elf_tr2.csv` | `scripts/figures/figS2_elf_tr2.py` (reads `data/z4_elf.tgz`) |
-| Eqs. (2)–(3): O₂ reference energy | `reference/O2.out.gz` | — |
+| Figs. 4 and 5: ELF map and line profiles | `data/z4_elf.tgz` (Gaussian cube files) | figures `scripts/figures/fig4_elf_map.py`, `scripts/figures/figS1_elf_profile.py` (Fig. 5) |
+| Section 3.6, Table 6, Fig. 6: radial-profile ELF descriptor (prominence) of all 38 Bi sites, all mask/bin settings | `data/zn_elf_tr2.csv` | `scripts/figures/figS2_elf_tr2.py` (Fig. 6; reads `data/z4_elf.tgz`) |
+| Section 2.4, Tables 3–4: residual pressures and harmonic volume-relaxation estimate | `data/zn_pres.log` | `scripts/zn_pres.py` |
+| Section 3.5: Bi_tet and Zn coordination in every configuration (A+B, BC1) | `data/zn_geo_tet.log` | `scripts/zn_geo_tet.py` |
+| Section 3.6: orbital character of the empty CBM bands of S60 (59 % O 2p, 25 % Bi_tet 6s) | `data/zn_s60_band.log` | `scripts/zn_s60_band.py` |
+| Section 2.8: dated thresholds and their outcomes | `docs/criteria.md` | — |
+| (not used in the paper from v1.7 on) O₂ reference energy | `reference/O2.out.gz` | — |
 
 `scripts/check_numbers.py` recomputes the energy and geometry numbers of Sections 3.2–3.5 directly from `data/zn_veri.csv`:
 
