@@ -1,7 +1,7 @@
 ee0ddfac36a14ff01578b1a9fab32ed8  .gitignore
 00dfc5f3bad88e23da0dc02005ddf675  .zenodo.json
 568b81f05b145bade0688bb31f8bc4d0  LICENSE
-6e9ee5b40679e15f51610bde872b7698  README.md
+207ede999743675498501817bfef11a7  README.md
 04a319ea84b595563487d75d5d257c5f  calculations/01_yakinsama/S60_e080k112/out/S60_e080k112.save/data-file-schema.xml.gz
 84bf10df3c9fd67aabf58c339c111071  calculations/01_yakinsama/S60_e080k112/run.in
 69ccd5079689c8e5a5110b43f03dcb61  calculations/01_yakinsama/S60_e080k112/run.out.gz
@@ -703,6 +703,7 @@ a36e0e7be44a4706a4446005245d8ab9  calculations/04_elek/V1P0/proj.out.gz
 1068a4b9fd64876c2dfd16d14461913e  data/pseudo_md5.txt
 bb9033fec2bfdd23762902b790bb6dea  data/z4_elf.tgz
 2d8ceb5e73d801159bb2af12c96a4d12  data/z4_pdos.csv
+7b4747cf15b1c4bf6ee4337a3c8365cb  data/z5_elf.tgz
 2be46e59201992d84cf942c6f9e49134  data/zn_eint.log
 4c88ca1547de9d582e68212790a6f11b  data/zn_elf_tr2.csv
 0b458ca0e5ef4f921a08ade8d30d0b91  data/zn_gap_sp_k223_rerun.log
