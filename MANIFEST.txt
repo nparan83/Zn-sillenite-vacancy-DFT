@@ -1,7 +1,7 @@
 ee0ddfac36a14ff01578b1a9fab32ed8  .gitignore
 00dfc5f3bad88e23da0dc02005ddf675  .zenodo.json
 568b81f05b145bade0688bb31f8bc4d0  LICENSE
-79e5a305dd1b72b6e20d70a5ac452684  README.md
+6e9ee5b40679e15f51610bde872b7698  README.md
 04a319ea84b595563487d75d5d257c5f  calculations/01_yakinsama/S60_e080k112/out/S60_e080k112.save/data-file-schema.xml.gz
 84bf10df3c9fd67aabf58c339c111071  calculations/01_yakinsama/S60_e080k112/run.in
 69ccd5079689c8e5a5110b43f03dcb61  calculations/01_yakinsama/S60_e080k112/run.out.gz
@@ -718,9 +718,16 @@ f897475ef40b7f6f9481a5c37d7f4cb3  data/zn_z2_oku.log
 0e40e8a6c24c8b91cb658b4d1ab63668  data/zn_z3_oku.log
 599e8f1ccc94cdc97c0cc2e1603543a7  data/zn_z3_oku_v3.log
 828497344bb5e27879953959eae23f09  data/zn_z4_oku_rerun.log
-d66af9123e29864cdfdb1aff461df55a  docs/criteria.md
+aece992d596a01d792449204e89c4696  data/zn_z5_oku.log
+7ee6462477f18c3b17905455cf32ae2e  data/zn_z5_pdos.log
+1b0c2776a1b9df0d2e67390369a8ca76  data/zn_z5_tr2.csv
+00500e5b08db6d4910e8c89ce0413f69  data/zn_z5_tr2.log
+9d48de1d38ec27408b60465d6a798a00  docs/criteria.md
 623344dde604a06f478676fbcf81355c  reference/O2.in
 a3a0920c390b5955d9b745ecba51be39  reference/O2.out.gz
+8a50d66223d86f1be6900a728db6561f  scripts/__pycache__/zn_z1.cpython-313.pyc
+f94440698913078a70d7d59d216d1968  scripts/__pycache__/zn_z3.cpython-313.pyc
+eb43cb52b7b1d6715bcc036924053890  scripts/__pycache__/zn_z4.cpython-313.pyc
 749d33a0a6419b0f9700f7d7de1b28fa  scripts/check_numbers.py
 16660b3161e5b6c25782d300b45fab2b  scripts/figures/fig1_energies.py
 73d8a6c6946b71f09ca7f76f86586305  scripts/figures/fig2_offset.py
@@ -745,3 +752,5 @@ a5d9225161af05f482b000db9207f133  scripts/zn_s60_band.py
 64977c13341831ce43ebc3a682ad269b  scripts/zn_z2c.py
 bf0917f10223b869aab0863bc39f90b6  scripts/zn_z3.py
 3ceda1a62739d898404e96b3a45648a5  scripts/zn_z4.py
+c9a73b782d08f9bc43a820c00de31b2e  scripts/zn_z5.py
+999afc2f3915becac06b9e5d226a2607  scripts/zn_z5_tr2.py

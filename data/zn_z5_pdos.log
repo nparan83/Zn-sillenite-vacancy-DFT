@@ -1,0 +1,7 @@
+AB1  PAW gap 1.951 eV | kafes Bi n_6s ort 1.8567 | BiI n_6s 1.7964 D -0.0603, 6s agirlik VBM-alti 1.796 CBM-ustu(5 eV) 0.177 | BiII n_6s 1.9374 D +0.0807, 6s agirlik VBM-alti 1.800 CBM-ustu(5 eV) 0.054
+     kafes Bi 6s agirlik ort: VBM-alti 1.857 CBM-ustu 0.107
+BS1  PAW gap 2.029 eV | kafes Bi n_6s ort 1.8568 | BiI n_6s 1.7835 D -0.0733, 6s agirlik VBM-alti 1.783 CBM-ustu(5 eV) 0.170 | BiII n_6s 1.9057 D +0.0489, 6s agirlik VBM-alti 1.794 CBM-ustu(5 eV) 0.083
+     kafes Bi 6s agirlik ort: VBM-alti 1.856 CBM-ustu 0.106
+BC1  PAW gap 2.179 eV | kafes Bi n_6s ort 1.8588 | BiI n_6s 1.7964 D -0.0624, 6s agirlik VBM-alti 1.796 CBM-ustu(5 eV) 0.179 | BiII n_6s 1.8338 D -0.0250, 6s agirlik VBM-alti 1.827 CBM-ustu(5 eV) 0.146
+     kafes Bi 6s agirlik ort: VBM-alti 1.856 CBM-ustu 0.105
+# jobs (sacct): znC_z5_AB1 00:21:51, znC_z5_BS1 00:43:56, znC_z5_BC1 00:22:21, znC_p1_BB1 03:22:44, znC_p1_AB1 03:04:09 (56 cores each)
