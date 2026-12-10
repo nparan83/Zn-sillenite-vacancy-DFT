@@ -1,0 +1,9 @@
+S60: ham ELF aralığı 0.0002 – 0.9501 | ızgara (160, 160, 100), aralık 0.092 / 0.092 / 0.090 Å
+   Bi-I: 0.6–1.8 Å maks kübik 0.878 @ 1.48 Å | doğrusal 0.875 @ 1.45 Å | profil min kübik -0.0138, doğrusal +0.0099 | O(3) 2.028 Å
+   Bi-II: 0.6–1.8 Å maks kübik 0.881 @ 1.48 Å | doğrusal 0.880 @ 1.46 Å | profil min kübik -0.0062, doğrusal +0.0095 | O(3) 2.031 Å
+V1P0: ham ELF aralığı 0.0002 – 0.9504 | ızgara (160, 160, 100), aralık 0.092 / 0.092 / 0.090 Å
+   Bi-I: 0.6–1.8 Å maks kübik 0.844 @ 1.50 Å | doğrusal 0.843 @ 1.51 Å | profil min kübik +0.0471, doğrusal +0.0545 | O(3) yok
+   Bi-II: 0.6–1.8 Å maks kübik 0.882 @ 1.48 Å | doğrusal 0.880 @ 1.47 Å | profil min kübik -0.0079, doğrusal +0.0057 | O(3) 2.033 Å
+BB2: ham ELF aralığı 0.0003 – 0.9502 | ızgara (160, 160, 100), aralık 0.092 / 0.092 / 0.090 Å
+   Bi-I: 0.6–1.8 Å maks kübik 0.845 @ 1.50 Å | doğrusal 0.843 @ 1.53 Å | profil min kübik +0.0480, doğrusal +0.0561 | O(3) yok
+   Bi-II: 0.6–1.8 Å maks kübik 0.848 @ 1.51 Å | doğrusal 0.846 @ 1.53 Å | profil min kübik +0.0470, doğrusal +0.0519 | O(3) yok

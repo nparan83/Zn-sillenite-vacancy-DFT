@@ -47,6 +47,9 @@ All `.out` and XML files are gzip-compressed; input files are plain text. Wavefu
 | Sections 2.3, 3.7, Tables 5–6: symmetry-free test (BB1, AB1) and electronic structure of AB1, BS1, BC1 (Löwdin, 6s weights, Zn populations) | `data/zn_z5_oku.log`, `data/zn_z5_pdos.log` | `scripts/zn_z5.py` (with `scripts/zn_z4.py`) |
 | Section 3.7, Table 6: radial-profile ELF descriptor of AB1, BS1, BC1 | `data/zn_z5_tr2.csv`, `data/zn_z5_tr2.log` | `scripts/zn_z5_tr2.py` (reads `data/z5_elf.tgz`) |
 | Section 2.8: dated thresholds and their outcomes | `docs/criteria.md` | — |
+| Section 3.6, Fig. 5: ELF maxima along the Bi_tet → vacancy lines | `data/zn_elf_profile.log` | `scripts/figures/figS1_elf_profile.py` (reads `data/z4_elf.tgz`) |
+| Table 6 (S60, V1P0, BB2): per-setting summary of the descriptor | `data/zn_elf_tr2_summary.log` | `scripts/zn_tr2_summary.py` |
+| One-file bundle of all reader outputs (for audits) | — | `bash scripts/zn_bundle.sh` (header `docs/bundle_header.txt`) |
 | (not used in the paper from v1.7 on) O₂ reference energy | `reference/O2.out.gz` | — |
 
 `scripts/check_numbers.py` recomputes the energy and geometry numbers of Sections 3.2–3.5 directly from `data/zn_veri.csv`:

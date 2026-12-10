@@ -1,0 +1,26 @@
+# kaynak_birlesik_SilenitZn.txt — numerical source bundle for "Oxygen-vacancy chemistry of zinc sillenite Bi38ZnO58 from first principles" (manuscript v1.8)
+# Concatenation of the reader outputs in github.com/nparan83/Zn-sillenite-vacancy-DFT (folder data/), each under a header naming the script that produced it.
+#
+# GLOSSARY (Turkish labels in the logs): oku = read; uret = generate; devam = continuation; kayma = offset (of Bi_tet toward its vacancy); sinif = class;
+# bosluk = vacancy; hucre = cell (H or T); olcek = scale factor a_exp/a_PBE (0.9828); aci = angle; yakinsama = convergence; elek = electronic; kafes = framework;
+# agirlik = weight; VBM-alti = below the VBM; CBM-ustu = above the CBM; adim = step(s); yok = none/absent; maks = maximum; ham = raw; izgara = grid;
+# aralik = range or spacing; kubik / dogrusal = cubic / linear interpolation; tek-nokta (sp) = single point; r3 = relaxation continued on the energy mesh;
+# E_Ry = total energy in Ry; [bir] = offset with the lattice aligned on the 36 framework Bi; [iki] = offset measured from Zn; ort = mean; belirginlik = prominence;
+# r_maks = bin centre of the profile maximum; maks_O = distance from the maximum to the nearest O nucleus; kabuk_maks = shell maximum; acik_oran = unmasked fraction;
+# q = Lowdin total population of the atom; D = n_6s(Bi_tet) - mean n_6s(framework Bi); r = D / D0 with D0 = -0.47165 (S60).
+# Units and constants: 1 Ry = 13.605693 eV; 1 bohr = 0.529177 A. Cells: H (P3 for O60; 97 atoms for O58), T (I222 for O60).
+# Valence electrons: O60 950, O59 944, O58 938 (SG15 ONCV); PAW 942, 936, 930.
+#
+# LITERATURE VALUES compared with the calculations, as used in the manuscript:
+#   Radaev, Muradyan, Simonov, Acta Cryst. B47 (1991) 1-6, single-crystal neutron, (Bi,Zn) sillenite: a = 10.207(3) A; Bi_M x = -0.020(1) -> offset 0.354(18) A
+#     (the text of that paper gives 0.364 A); Zn-O(3) 1.947(2) A; Bi_M-O(3) 3 x 2.091(6) A; O-Bi-O 98.9 deg; O(3) occupancy 0.83(1).
+#     Printed z(Bi, 24f) = 0.13792 does not reproduce its own Table 3 distances; z = 0.01379 reproduces them to 1e-4 A (data/zn_z0.log).
+#     Expressed at a_PBE = 10.3859 A: Bi-O 2.128 A, O-Bi-O 98.9 deg, height of Bi above its O3 plane h = 1.020 A.
+#   Hu, PhD thesis, Univ. of Sheffield (2013), NPD Rietveld, Tables 4.2-4.3: a = 10.2086(2) A; Bi2 x = -0.0203(8) -> offset 0.359(14) A; Bi2-O3 2.101(8) A x 3;
+#     O3-Bi2-O3 99.0(8) deg; M-O3 1.954(4) A x 4.
+#   Melting: Guha et al. (2004) incongruent melting 753 +- 2 C; Gong et al. (2023) 747 +- 1 C. kB*T at 700 C = 0.0839 eV.
+#   Wiehl et al., J. Solid State Chem. 208 (2013): bulk moduli of Bi12SiO20, Bi12GeO20, Bi12TiO20 = 63, 63, 48 GPa (48 GPa used in data/zn_pres.log).
+#   Lattice parameters: Zn sillenite 10.207 A, Fe sillenite 10.184 A (Radaev 1991); Materials Project mp-759730 (Bi25FeO40, computed) a = 10.3625 A.
+#     a_PBE(Zn) = 10.3625 x 10.207 / 10.184 = 10.3859 A.
+#   Paran, TR2 (submitted): radial-profile prominence 0.13-0.22 for every Bi3+ site and <= 0.01 for every Bi5+ site in Bi25FeO40, alpha-Bi2O3 and NaBiO3;
+#     maximum 1.38-1.43 A from Bi and >= 2.39 A from every O nucleus; 0.2 A bins reduce or remove the Bi3+ maxima.
