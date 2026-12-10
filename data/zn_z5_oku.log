@@ -1,0 +1,15 @@
+D0 (S60) = -0.47165  (makale -0.47165)
+AB1  geometri (5 en yakin O, A): BiI 2.126 2.126 2.126 3.128 3.128 | BiII 2.278 2.283 2.283 2.283 3.183 | Zn 1.949 1.949 1.949 2.339 3.714
+     PAW gap 1.951 eV | kafes n_6s 1.8567 | BiI n_6s 1.7964 r 0.13 q 13.809 | BiII n_6s 1.9374 r -0.17 q 13.745 | Zn q 11.775
+     NC: JD 1, E -7417.68477832 Ry, cube True
+BS1  geometri (5 en yakin O, A): BiI 2.082 2.090 2.141 3.482 3.575 | BiII 2.194 2.197 2.227 2.610 3.038 | Zn 2.018 2.029 2.030 2.032 3.331
+     PAW gap 2.029 eV | kafes n_6s 1.8568 | BiI n_6s 1.7835 r 0.16 q 13.835 | BiII n_6s 1.9057 r -0.10 q 13.757 | Zn q 11.773
+     NC: JD 1, E -7417.65677425 Ry, cube True
+BC1  geometri (5 en yakin O, A): BiI 2.125 2.125 2.125 3.203 3.203 | BiII 2.145 2.145 2.145 3.104 3.104 | Zn 2.001 2.029 2.029 2.029 3.336
+     PAW gap 2.179 eV | kafes n_6s 1.8588 | BiI n_6s 1.7964 r 0.13 q 13.809 | BiII n_6s 1.8338 r 0.05 q 13.793 | Zn q 11.773
+     NC: JD 1, E -7417.66470848 Ry, cube True
+yazildi: 99_analiz/z5_elf.tgz (3 cube)
+BB1  rel_p1      JD 1 bfgs 1 adim 39 E -7417.72891349 | P3 sonuna gore RMS 0.003 max 0.014 A | BiI 2.120 2.120 2.121 3.199 | BiII 2.114 2.114 2.114 3.255
+BB1  rel_p1/k223 yok
+AB1  rel_p1      JD 1 bfgs 1 adim 35 E -7417.6747713 | P3 sonuna gore RMS 0.005 max 0.012 A | BiI 2.124 2.124 2.125 3.129 | BiII 2.266 2.279 2.279 2.280
+AB1  rel_p1/k223 yok
