@@ -11,7 +11,7 @@ def adlar(at):
         else: out.append(o[1])
     return out
 full = z.kur('H'); fad = adlar(full)
-for a in ['CP0', 'CQ1', 'C01', 'C14', 'C02', 'C03']:
+for a in z6.TAR:
     r = z3.rel_oku('tarama/' + a)
     if not r or not r['X']: print(a, 'relaks yok'); continue
     X, ide = r['X'], z3.yapi(a)[0]; lab = [o[1] for o in ide]
