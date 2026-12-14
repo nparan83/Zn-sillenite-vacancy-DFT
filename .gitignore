@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+figures/vesta/
+figures/zn_vesta_cubes.zip
+data/ildos/*.cube

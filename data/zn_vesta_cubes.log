@@ -1,0 +1,4 @@
+S60  ildos atoms kept 15 (BiI P0 P1 P2 P3 BiII Q0 Q1 Q2 Q3 Zn Z0 Z1 Z2 Z3) | frac range 0.015-0.975 | data max 0.2099
+V1P0 ildos atoms kept 14 (BiI P1 P2 P3 BiII Q0 Q1 Q2 Q3 Zn Z0 Z1 Z2 Z3) | frac range 0.013-0.976 | data max 0.2015
+BB2  elf   atoms kept 8 (BiI P1 P2 P3 BiII Q0 Q2 Q3) | frac range 0.215-0.856 | data max 0.8469 [Zn unit cut by the boundary: left out]
+AB1  elf   atoms kept 9 (BiI P1 P2 P3 BiII Q0 Q1 Q2 Q3) | frac range 0.175-0.855 | data max 0.8397 [Zn unit cut by the boundary: left out]
