@@ -1,0 +1,82 @@
+== C1-C2: O58, H hucresi (E: rel_k223 > sp_k223; BB2 referans) ==
+BB1   B+B'  P0+Q0  sp       32.0 meV Fmax 0.00096 | BiI 2.12 2.12 2.12 3.20 | BiII 2.11 2.11 2.11 3.26 | Zn 2.02 2.02 2.02 2.02
+BB2   B+B'  P0+Q1  r3        0.0 meV Fmax 0.00041 | BiI 2.12 2.12 2.13 3.21 | BiII 2.11 2.11 2.12 3.23 | Zn 2.01 2.01 2.02 2.03
+BB3   B+B'  P1+Q0  r3      282.6 meV Fmax 0.00049 | BiI 2.10 2.13 2.13 3.14 | BiII 2.11 2.11 2.12 3.23 | Zn 2.02 2.03 2.03 2.03
+BB4   B+B'  P1+Q1  r3       77.6 meV Fmax 0.00049 | BiI 2.11 2.12 2.13 3.23 | BiII 2.10 2.12 2.12 3.20 | Zn 2.01 2.03 2.03 2.03
+BB5   B+B'  P1+Q2  r3      193.3 meV Fmax 0.00054 | BiI 2.11 2.12 2.13 3.15 | BiII 2.10 2.11 2.12 3.20 | Zn 2.01 2.02 2.03 2.03
+BB6   B+B'  P1+Q3  r3      120.1 meV Fmax 0.00045 | BiI 2.11 2.12 2.13 3.20 | BiII 2.11 2.11 2.12 3.17 | Zn 2.01 2.02 2.02 2.03
+BS1   B+B   P0+P1  r3     1136.8 meV Fmax 0.00065 | BiI 2.08 2.09 2.14 3.48 | BiII 2.19 2.20 2.23 2.61 | Zn 2.02 2.03 2.03 2.03
+BS2   B+B   P1+P2  r3     1238.7 meV Fmax 0.00065 | BiI 2.08 2.10 2.14 3.44 | BiII 2.19 2.20 2.24 2.58 | Zn 2.03 2.03 2.03 2.04
+BS3   B+B   Q0+Q1  r3      970.0 meV Fmax 0.00035 | BiI 2.27 2.28 2.29 2.31 | BiII 2.08 2.08 2.15 3.57 | Zn 2.00 2.00 2.01 2.02
+BS4   B+B   Q1+Q2  r3     1061.4 meV Fmax 0.00069 | BiI 2.29 2.30 2.30 2.31 | BiII 2.07 2.08 2.16 3.52 | Zn 2.00 2.00 2.02 2.03
+AB1   A+B   Z0+P0  r3      755.8 meV Fmax 0.00058 | BiI 2.13 2.13 2.13 3.13 | BiII 2.28 2.28 2.28 2.28 | Zn 1.95 1.95 1.95 2.34
+AB2   A+B   Z0+Q0  r3      823.1 meV Fmax 0.00031 | BiI 2.28 2.28 2.28 2.31 | BiII 2.12 2.12 2.12 3.23 | Zn 1.95 1.95 1.95 2.38
+AB3   A+B   Z0+P1  r3      920.6 meV Fmax 0.00030 | BiI 2.11 2.13 2.13 3.10 | BiII 2.25 2.25 2.29 2.31 | Zn 1.94 1.96 1.98 2.30
+AB4   A+B   Z0+Q1  r3      866.5 meV Fmax 0.00032 | BiI 2.27 2.27 2.30 2.30 | BiII 2.11 2.11 2.12 3.22 | Zn 1.95 1.95 1.96 2.31
+AB5   A+B   Z1+P0  r3      881.4 meV Fmax 0.00036 | BiI 2.12 2.12 2.13 3.17 | BiII 2.27 2.28 2.28 2.32 | Zn 1.93 1.94 1.96 2.37
+AB6   A+B   Z1+Q0  r3      817.8 meV Fmax 0.00035 | BiI 2.25 2.27 2.28 2.33 | BiII 2.12 2.12 2.12 3.15 | Zn 1.94 1.95 1.96 2.35
+AB7   A+B   Z1+P1  r3      830.8 meV Fmax 0.00031 | BiI 2.11 2.13 2.13 3.08 | BiII 2.27 2.28 2.29 2.29 | Zn 1.95 1.95 1.96 2.33
+AB8   A+B   Z1+P2  r3      973.1 meV Fmax 0.00034 | BiI 2.12 2.12 2.12 3.21 | BiII 2.27 2.28 2.29 2.30 | Zn 1.95 1.95 1.95 2.42
+AB9   A+B   Z1+P3  r3      844.9 meV Fmax 0.00062 | BiI 2.12 2.12 2.12 3.14 | BiII 2.27 2.28 2.28 2.31 | Zn 1.95 1.95 1.95 2.34
+AB10  A+B   Z1+Q1  r3      705.0 meV Fmax 0.00034 | BiI 2.24 2.25 2.25 2.42 | BiII 2.11 2.12 2.12 3.22 | Zn 1.94 1.94 1.95 2.35
+AB11  A+B   Z1+Q2  r3      791.8 meV Fmax 0.00032 | BiI 2.25 2.25 2.27 2.39 | BiII 2.11 2.11 2.13 3.24 | Zn 1.94 1.94 1.96 2.35
+AB12  A+B   Z1+Q3  r3      871.7 meV Fmax 0.00039 | BiI 2.25 2.25 2.27 2.39 | BiII 2.11 2.12 2.12 3.22 | Zn 1.93 1.95 1.96 2.36
+AA1   A+A   Z0+Z1  r3     1779.7 meV Fmax 0.00034 | BiI 2.18 2.20 2.24 2.65 | BiII 2.21 2.22 2.26 2.47 | Zn 1.83 1.89 2.04 3.44
+AA2   A+A   Z1+Z2  r3     1684.3 meV Fmax 0.00044 | BiI 2.21 2.22 2.23 2.55 | BiII 2.27 2.30 2.31 2.32 | Zn 1.83 1.87 2.04 3.41
+BC1   B+C   P0+C0  sp     1028.8 meV Fmax 0.00100 | BiI 2.12 2.12 2.12 3.20 | BiII 2.14 2.14 2.14 3.10 | Zn 2.00 2.03 2.03 2.03
+sinif minimumlari (meV, BB2 = 0): B+B' 0 (BB2) | A+B 705 (AB10) | B+B 970 (BS3) | B+C 1029 (BC1) | A+A 1684 (AA2)
+
+== C3: O59 tek bosluk (V1P0 referans) ==
+V1P0  P0     sp        0.0 meV
+V1Q1  Q1     r3       90.5 meV
+V1P1  P1     r3      183.4 meV
+V1Q0  Q0     r3      236.7 meV
+V1Z0  Z0     r3      912.8 meV
+V1Z1  Z1     r3      909.5 meV
+
+== C4: kafes-O taramasi (relaks k111 forc 1e-3 + sp k223; CP0 referans) ==
+tarama hatasi CP0 - V1P0 (tam): +61.5 meV
+tarama hatasi CQ1 - V1Q1 (tam): +61.4 meV
+CP0  P0     sp        0.0 meV
+CQ1  Q1     sp       90.4 meV
+C01  O1_00  sp       -6.8 meV <-- B en dusugune 0.30 eV icinde: cift hesabi gerekli
+C02  O1_03  sp      113.6 meV <-- B en dusugune 0.30 eV icinde: cift hesabi gerekli
+C03  O2_00  sp      858.8 meV
+C04  O1_06  sp     1678.6 meV
+C05  O2_01  sp     1057.0 meV
+C06  O1_07  sp     1444.6 meV
+C07  O1_10  sp     1278.6 meV
+C08  O1_13  sp     1082.7 meV
+C09  O1_17  sp     1313.5 meV
+C10  O1_18  sp     1625.8 meV
+C11  O2_02  sp      951.5 meV
+C12  O2_03  sp      967.5 meV
+C13  O1_23  sp     1561.9 meV
+C14  O1_24  sp      105.3 meV <-- B en dusugune 0.30 eV icinde: cift hesabi gerekli
+C15  O1_25  sp     1739.6 meV
+C16  O1_26  sp     1368.7 meV
+C17  O2_07  sp     1506.1 meV
+C18  O2_08  sp     1390.7 meV
+
+== C5: Bader (PAW; Q = Z_val - N) ==
+S60  BiI +2.175 BiII +2.191 Zn +1.185 | kafes Bi ort +1.777 (+1.765..+1.787) | O ort -1.159 | toplam -0.0068
+V1P0 BiI +1.554 BiII +2.212 Zn +1.161 | kafes Bi ort +1.772 (+1.703..+1.794) | O ort -1.165 | toplam -0.0068
+BB2  BiI +1.553 BiII +1.536 Zn +1.217 | kafes Bi ort +1.766 (+1.703..+1.801) | O ort -1.170 | toplam -0.0067
+AB1  BiI +1.569 BiII +1.718 Zn +1.124 | kafes Bi ort +1.764 (+1.713..+1.793) | O ort -1.171 | toplam -0.0067
+BS1  BiI +1.515 BiII +1.676 Zn +1.176 | kafes Bi ort +1.762 (+1.701..+1.797) | O ort -1.169 | toplam -0.0068
+BC1  BiI +1.562 BiII +1.593 Zn +1.184 | kafes Bi ort +1.763 (+1.702..+1.793) | O ort -1.169 | toplam -0.0068
+
+== C5: ILDOS ==
+S60: prefix='ild_S60', outdir='./out', filplot='ildos.dat', plot_num=10, emin=10.0972, emax=10.2872
+V1P0: prefix='ild_V1P0', outdir='./out', filplot='ildos.dat', plot_num=10, emin=10.1399, emax=10.2699
+yazildi: 99_analiz/z6_ildos.tgz (2 cube)
+
+== C6: O2 ==
+e080 JD 1 bfgs 1 E -63.61080964 Ry  d(O-O) 1.2190 A  M 2.0
+     E(BB2) + E(O2) - E(S60) = 0.024 eV (80 Ry, k223; O2 duzeltmesiz)
+e090 JD 1 bfgs 1 E -63.61116194 Ry  d(O-O) 1.2189 A  M 2.0
+
+yeni islerin duvar suresi 264.9 sa x 56 = 14833 c-saat (sacct ile teyit et)
+V1P0   sp  +0.0 meV (sp on-degeri +0.0) | BiI 2.12 2.12 2.12 3.25 3.25 | BiII 2.03 2.03 2.03 2.03 3.39
+V1P1   r3  +183.4 meV (sp on-degeri +185.3) | BiI 2.11 2.12 2.12 3.22 3.27 | BiII 2.03 2.03 2.04 2.04 3.23
+V1P3b  sp? nan | BiI 2.11 2.12 2.12 3.21 3.24 | BiII 2.05 2.06 2.06 2.09 2.30
