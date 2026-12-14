@@ -1,0 +1,23 @@
+1. Loewdin total populations (PAW projwfc, calculations/04_elek/AD/proj.out.gz; atoms 37 Bi-I, 38 Bi-II, 39 Zn)
+   S60  Bi-I 13.2234  Bi-II 13.2302  Zn 11.7792
+   V1P0 Bi-I 13.8148  Bi-II 13.2284  Zn 11.7799
+   BB2  Bi-I 13.8158  Bi-II 13.8254  Zn 11.7774
+2. Norm of the residual force vector in the PAW scf (calculations/04_elek/AD/paw.out.gz)
+   S60  Total force = 0.008418 Ry/bohr
+   V1P0 Total force = 0.010154 Ry/bohr
+   BB2  Total force = 0.008092 Ry/bohr
+3. Ideal Bi-II to C0 (= O2_02, the O(2) on the threefold axis of Bi-II), a = 10.3859 A: 3.374 A
+4. Closest O(3) of Bi-II to framework Bi atom 7 (index 6), final geometries (rel_k223/run.out.gz)
+   BS1  2.471 A (Q0)
+   BB2  2.600 A (Q0)
+5. Framework-Bi ELF prominence, main setting (data/zn_z5_tr2.csv; Rm 2.6 A, theta 45, dr 0.05)
+   AB1  n 36  min 0.1612 (atom 1)  second 0.1612 (atom 8)  max 0.1920
+   BS1  n 36  min 0.0000 (atom 6)  second 0.1458 (atom 14)  max 0.2162
+   BC1  n 36  min 0.1491 (atom 7)  second 0.1491 (atom 12)  max 0.1834
+6. O atoms within 2.6 A of Bi_tet and within 45 deg of the Bi -> vacant O(3) site direction (final geometries)
+   V1P0 BiI  -> P0: none
+   BB2  BiI  -> P0: none
+   BB2  BiII -> Q1: none
+7. forc_conv_thr in the stored relaxation inputs (calculations/03_site)
+   */run.in          {'1.0d-4': 25}
+   */rel_k223/run.in {'1.0d-3': 13}

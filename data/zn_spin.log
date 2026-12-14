@@ -1,0 +1,4 @@
+V1P0 free E-E0 =  +0.0011 eV (+1.1 meV) | M 0.00, |M| 0.00 | ref V1P0/sp_k223/run.out.gz (k 2 2 3 0 0 0)
+V1P0 M2   E-E0 =  +1.5061 eV (+1506.1 meV) | M 2.00, |M| 2.12 | ref V1P0/sp_k223/run.out.gz (k 2 2 3 0 0 0)
+BB2  free E-E0 =  +0.0011 eV (+1.1 meV) | M 0.00, |M| 0.00 | ref BB2/rel_k223/run.out.gz (k 2 2 3 0 0 0)
+BB2  M2   E-E0 =  +2.3985 eV (+2398.5 meV) | M 2.00, |M| 2.01 | ref BB2/rel_k223/run.out.gz (k 2 2 3 0 0 0)
