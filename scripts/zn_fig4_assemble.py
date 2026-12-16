@@ -1,6 +1,7 @@
 # assemble.py : 2x2 figure from the cleaned VESTA renders (v2/*_clean.png)
 # (a) S60 ILDOS  (b) V1P0 ILDOS  (c) BB2 ELF  (d) AB1 ELF ; Bi-I left, Bi-II right (projected x from the cubes)
-import cv2, numpy as np
+import cv2, numpy as np, sys
+SRC = sys.argv[1] if len(sys.argv) > 1 else 'v2'   # v3 = VESTA re-export with unit cell hidden (no cleaning needed)
 from PIL import Image, ImageDraw, ImageFont
 
 P = [('S60', '(a)', 'S60, ILDOS'), ('V1P0', '(b)', 'V1P0, ILDOS'),
@@ -21,7 +22,7 @@ def bi_x(img):
 
 tiles = []
 for key, let, lab in P:
-    im = cv2.imread('v2/%s_clean.png' % key)[Y0:Y1, X0:X1]
+    im = cv2.imread('%s/%s_clean.png' % (SRC, key))[Y0:Y1, X0:X1]
     nw = (im.min(2) < 240).astype(np.uint8)                      # drop isolated specks (cell-corner leftovers)
     n, cc, st, _ = cv2.connectedComponentsWithStats(nw, connectivity=8)
     small = np.isin(cc, [i for i in range(1, n) if st[i, 4] < 400]); im[small] = 255
