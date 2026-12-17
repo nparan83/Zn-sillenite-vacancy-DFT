@@ -1,0 +1,12 @@
+# zn_z6c sp_k223 (17.12.2026, TRUBA hamsi 56 cekirdek) — O(2) yakalama varyantlari vs atalari, sp-sp karsilastirma
+# kaynak: 03_site/<ad>/sp_k223/run.out, son '!' satiri; dE = (E_varyant - E_ata) * 13605.693 meV
+V1Q1b  -7449.54513202 | V1Q1 -7449.54522163 | dE = +1.22 meV
+BB2b   -7417.74019601 | BB2  -7417.74021967 | dE = +0.32 meV
+BB2c   -7417.74017127 | BB2  -7417.74021967 | dE = +0.66 meV
+BB4b   -7417.73434438 | BB4  -7417.73450884 | dE = +2.24 meV
+BB6b   -7417.73150182 | BB6  -7417.73138733 | dE = -1.56 meV
+# sp duzeyinde BB2'ye gore: BB4 +77.7, BB6 +120.2 (r3 degerleri 77.6, 120.1 -> rel_k223 etkisi <= 0.1 meV)
+# geometri (zn_z6c.py oku, 16.12): bes varyantta da yakalanan O(2) atanin mesafesine dondu (V1Q1b Bi-I 3.33; BB2b 3.25; BB2c 3.24; BB4b 3.20; BB6b 3.21 A); yakalama yalniz V1P3b'de (Bi-II 2.30 A)
+# toplam kuvvet normu (sp): V1Q1b 0.005574, BB2b 0.004664, BB2c 0.004652, BB4b 0.004956, BB6b 0.004930 Ry/bohr
+# karar: |dE| <= 2.3 meV -> rel_k223 acilmadi; BB2 taban durum
+# maliyet (sacct): relaks 29.40 sa x 56 = 1646 c-saat; sp 2.41 sa x 56 = 135; toplam 1781 c-saat
