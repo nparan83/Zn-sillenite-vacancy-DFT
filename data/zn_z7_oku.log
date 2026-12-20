@@ -7,3 +7,7 @@ S60M  rel JD 1 BF 1 E -7481.35174962 | sp_k332 E -7481.35274956 Fmax 0.00025997
 # sacct: 7233118 znC_z7_S60M 15:21:43 x56 = 860.3 c-saat; 7248149 znC_z7sp_S60M 00:35:30 x56 = 33.1 c-saat; toplam 893.4
 # H k223 yakinsamasi (zn_z3_oku.log O3c): k224 +0.9, k333 -0.5 meV; M k332 icin k442 kontrolu bekliyor
 # O58 sinif farki (zn_z3_oku.log O9): B+B' disi - B+B': H +0.7558 eV, T +0.5706 eV
+# k442 kontrolu (20.12.2026):
+S60M  rel JD 1 BF 1 E -7481.35174962 | sp_k442 E -7481.35277154 Fmax 0.00026829
+  S60M(k442) - S60(H, k223) = +0.1 meV/99 atom ; S60M k332 -> k442 = -0.3 meV (esik 5 meV: GECTI)
+# sacct: 7255279 znC_z7k4_S60M 01:04:02 x56 = 59.8 c-saat ; z7 toplam 893.4 + 59.8 = 953.2 c-saat
