@@ -6,4 +6,4 @@ AM1  rel JD 1 BF 1 adim 84 sa 7.3 E -7417.5740316 | sp_k332 E -7417.67315018 Fma
 # tani: k111 -> k332 enerji kaymasi BM1 -1.243 eV, AM1 -1.349 eV; k332 Fmax 0.0083/0.0086 Ry/bohr (protokol esigi 1e-3).
 #   O60'ta M ile H dejenere (+0.1 meV) iken O58'de +528 meV -> k111 geometrisi gecersiz; sayilar metne girmez.
 # duzeltme: zn_z7b3.py k3 (k332 relaks devami, forc 1e-3) — H'deki rel_k223 protokolunun aynisi
-# sacct: relaks 06:54:27 + 07:21:18, sp 00:55:55 + 00:58:07 -> x56 = 800.6 + 106.4 = 907.0 c-saat
+# sacct: relaks 06:54:27 + 07:21:18, sp 00:55:55 + 00:58:07 -> x56 = 798.7 + 106.4 = 905.1 c-saat
