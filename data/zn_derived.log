@@ -1,0 +1,46 @@
+1. All O58 configurations relative to BB2 (meV per cell): E, and E + harmonic pressure estimate (B0 = 48 GPa)
+   BB2   B+B'       0.0  P +2.07 kbar  corrected      0.0
+   BB1   B+B'      32.0  P +2.40 kbar  corrected     30.4
+   BB4   B+B'      77.6  P +1.66 kbar  corrected     79.3
+   BB6   B+B'     120.1  P +1.32 kbar  corrected    122.9
+   BT5   B+B'     127.7  P +2.15 kbar  corrected    127.4
+   BT6   B+B'     133.0  P +1.75 kbar  corrected    134.3
+   BT2   B+B'     191.4  P +1.24 kbar  corrected    194.4
+   BB5   B+B'     193.3  P +1.42 kbar  corrected    195.8
+   BT1   B+B'     199.7  P +1.30 kbar  corrected    202.5
+   BB3   B+B'     282.6  P +0.99 kbar  corrected    286.2
+   BT4   B+B'     338.4  P +0.57 kbar  corrected    342.7
+   BM1   B+B'     350.3  P +3.36 kbar  corrected    342.6
+   BT3   B+B'     385.8  P +1.16 kbar  corrected    389.0
+   AT1   A+B      698.3  P +6.01 kbar  corrected    663.6
+   AB10  A+B      705.0  P +6.05 kbar  corrected    669.7
+   AT2   A+B      727.0  P +6.04 kbar  corrected    691.9
+   AM1   A+B      747.5  P +5.69 kbar  corrected    716.9
+   AB1   A+B      755.8  P +5.35 kbar  corrected    729.2
+   AB11  A+B      791.8  P +5.30 kbar  corrected    765.8
+   AB6   A+B      817.8  P +5.56 kbar  corrected    788.7
+   AB2   A+B      823.1  P +5.62 kbar  corrected    793.3
+   AB7   A+B      830.8  P +4.92 kbar  corrected    809.0
+   AB9   A+B      844.9  P +4.79 kbar  corrected    824.5
+   AB4   A+B      866.5  P +4.39 kbar  corrected    850.1
+   AB12  A+B      871.7  P +5.06 kbar  corrected    848.4
+   AB5   A+B      881.4  P +4.27 kbar  corrected    866.2
+   AB3   A+B      920.6  P +5.07 kbar  corrected    897.2
+   BS3   B+B      970.0  P +5.69 kbar  corrected    939.3
+   AB8   A+B      973.1  P +4.18 kbar  corrected    958.7
+   BC1   B+C     1028.8  P +0.65 kbar  corrected   1033.0
+   BS4   B+B     1061.4  P +4.52 kbar  corrected   1043.8
+   BS1   B+B     1136.8  P +4.56 kbar  corrected   1118.8
+   BS2   B+B     1238.7  P +4.03 kbar  corrected   1225.6
+   AA2   A+A     1684.3  P +8.76 kbar  corrected   1605.1
+   AA1   A+A     1779.7  P +9.48 kbar  corrected   1686.2
+   uncorrected: highest B+B' BT3 385.8, lowest A+B AT1 698.3, separation 312.5 meV
+   corrected: highest B+B' BT3 389.0, lowest A+B AT1 663.6, separation 274.5 meV
+2. Same-cell gaps corrected for pressure: AT1-BT5 536.2, AT2-BT5 564.5, AM1-BM1 374.2, AB10-BB2 669.7 meV
+   harmonic shift of A+B  (H and T cells, relative to the lowest configuration of the cell): -35.3 to -14.4 meV
+   harmonic shift of B+B  (H and T cells, relative to the lowest configuration of the cell): -30.7 to -13.1 meV
+   harmonic shift of A+A  (H and T cells, relative to the lowest configuration of the cell): -93.5 to -79.2 meV
+   harmonic shift of B+B' (H and T cells, relative to the lowest configuration of the cell): -1.6 to 4.7 meV
+3. Secant bulk modulus BB2: P(10.2070 A) 24.28, P(10.3859 A) -1.01 kbar (80 Ry) -> B0 = dP / ln(V_ref/V_exp) = 48.5 GPa
+3. Secant bulk modulus BB1: P(10.2070 A) 24.51, P(10.3859 A) -0.68 kbar (80 Ry) -> B0 = dP / ln(V_ref/V_exp) = 48.3 GPa
+4. V1P0 ILDOS: O(3) of Bi-II 65.0 % + Bi-II 20.6 % = 85.6 %; Bi share of the unit 24 %
