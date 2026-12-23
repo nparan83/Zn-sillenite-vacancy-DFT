@@ -1,0 +1,43 @@
+# zn_ab_geo.py = zn_m_geo.py, liste AB4-9, AB11, AB12 (23.12.2026, TRUBA)
+AB4   E -7417.67664173 Ry
+   BiI  CN(2.6) 4 | 2.27 P2  2.27 P3  2.30 P0  2.30 P1  3.12 O2
+   BiII CN(2.6) 3 | 2.11 Q0  2.11 Q2  2.12 Q3  3.22 O2  3.29 O2
+   Zn   CN(2.6) 4 | 1.95 Z3  1.95 Z1  1.96 Z2  2.31 O2  3.61 O2
+   kayma > 0.6 A: ['Zn'] | en buyuk 3: Zn 0.72 P0 0.43 O2 0.35
+AB5   E -7417.67554580 Ry
+   BiI  CN(2.6) 3 | 2.12 P3  2.12 P1  2.13 P2  3.17 O2  3.18 O2
+   BiII CN(2.6) 4 | 2.27 Q2  2.28 Q3  2.28 Q1  2.32 Q0  3.15 O2
+   Zn   CN(2.6) 4 | 1.93 Z0  1.94 Z3  1.96 Z2  2.37 O2  3.64 O2
+   kayma > 0.6 A: ['Zn'] | en buyuk 3: Zn 0.66 Q0 0.40 O2 0.35
+AB6   E -7417.68021503 Ry
+   BiI  CN(2.6) 4 | 2.25 P2  2.27 P3  2.28 P0  2.33 P1  2.98 O2
+   BiII CN(2.6) 3 | 2.12 Q2  2.12 Q1  2.12 Q3  3.15 O2  3.28 O2
+   Zn   CN(2.6) 4 | 1.94 Z0  1.95 Z3  1.96 Z2  2.35 O2  3.58 O2
+   kayma > 0.6 A: ['Zn'] | en buyuk 3: Zn 0.65 P1 0.43 O2 0.37
+AB7   E -7417.67925968 Ry
+   BiI  CN(2.6) 3 | 2.11 P3  2.13 P0  2.13 P2  3.08 O2  3.18 O2
+   BiII CN(2.6) 4 | 2.27 Q2  2.28 Q1  2.29 Q3  2.29 Q0  3.07 O2
+   Zn   CN(2.6) 4 | 1.95 Z0  1.95 Z3  1.96 Z2  2.33 O2  3.61 O2
+   kayma > 0.6 A: ['Zn'] | en buyuk 3: Zn 0.69 Q1 0.37 O2 0.36
+AB8   E -7417.66880262 Ry
+   BiI  CN(2.6) 3 | 2.12 P3  2.12 P0  2.12 P1  3.21 O2  3.23 O2
+   BiII CN(2.6) 4 | 2.27 Q3  2.28 Q1  2.29 Q2  2.30 Q0  3.03 O2
+   Zn   CN(2.6) 4 | 1.95 Z3  1.95 Z0  1.95 Z2  2.42 O2  3.67 O2
+   kayma > 0.6 A: ['Zn'] | en buyuk 3: Zn 0.67 Q2 0.37 Q1 0.34
+AB9   E -7417.67822748 Ry
+   BiI  CN(2.6) 3 | 2.12 P1  2.12 P0  2.12 P2  3.14 O2  3.19 O2
+   BiII CN(2.6) 4 | 2.27 Q1  2.28 Q3  2.28 Q2  2.31 Q0  3.09 O2
+   Zn   CN(2.6) 4 | 1.95 Z2  1.95 Z3  1.95 Z0  2.34 O2  3.68 O2
+   kayma > 0.6 A: ['Zn'] | en buyuk 3: Zn 0.69 O2 0.35 Q0 0.34
+AB11  E -7417.68213010 Ry
+   BiI  CN(2.6) 4 | 2.25 P3  2.25 P2  2.27 P0  2.39 P1  3.02 O2
+   BiII CN(2.6) 3 | 2.11 Q1  2.11 Q0  2.13 Q3  3.24 O2  3.26 O2
+   Zn   CN(2.6) 4 | 1.94 Z0  1.94 Z2  1.96 Z3  2.35 O2  3.54 O2
+   kayma > 0.6 A: ['Zn'] | en buyuk 3: Zn 0.64 P1 0.52 O2 0.39
+AB12  E -7417.67625922 Ry
+   BiI  CN(2.6) 4 | 2.25 P2  2.25 P0  2.27 P3  2.39 P1  2.94 O2
+   BiII CN(2.6) 3 | 2.11 Q1  2.12 Q0  2.12 Q2  3.22 O2  3.26 O2
+   Zn   CN(2.6) 4 | 1.93 Z3  1.95 Z0  1.96 Z2  2.36 O2  3.62 O2
+   kayma > 0.6 A: ['Zn'] | en buyuk 3: Zn 0.62 P1 0.55 O2 0.40
+# depodaki run.out'lardan ayni olcu (23.12): Zn kaymasi AB1 0.67 AB2 0.71 AB3 0.65 AT1 0.77 AT2 0.68 ; 4. komsu O2: 2.34 2.38 2.30 2.22 2.32
+# zn_m_geo.log: AB10 0.64 (O2 2.35), AM1 0.67 (O2 2.31) -> 15/15 A+B: 4. komsu O2 2.22-2.42 A, Zn kaymasi 0.62-0.77 A (ideal 2a konumundan, olceksiz)
