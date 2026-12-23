@@ -1,0 +1,9 @@
+# zn_z7b3 (23.12.2026, TRUBA hamsi 56 cekirdek) — BM1/AM1 k332 relaks devami (forc 1e-3), dizin 03_site/AD/rel_k223
+BM1  r3(k332) JD 1 BF 1 adim 29 sa 21.4 E -7417.71457914 Fmax 0.0003259
+AM1  r3(k332) JD 1 BF 1 adim 28 sa 21.9 E -7417.68538126 Fmax 0.00036383
+  M sinif farki [r3] E(AM1) - E(BM1) = +0.397 eV  (H +0.705, T +0.571; k111-tarama sp: +0.385)
+  O58 duzen [r3]: E(BM1, M) - E(BB2, H) = +350.3 meV/97 atom (tarama sp: +527.8)
+P (80 Ry, kbar): BM1 0.28 ; AM1 2.61   (+3.08 kbar kesme duzeltmesi: 3.36 ; 5.69 ; harmonik duzeltmeyle AM1-BM1 +374.2 meV)
+# sacct: 7271129 znC_z7b3_BM1 21:21:18 (CPUTimeRAW 4305168 s), 7271130 znC_z7b3_AM1 21:55:16 (4419296 s) -> 1195.9 + 1227.6 = 2423.5 c-saat
+# DIKKAT: M hucresinde 10 esdeger-olmayan B+B' ve 16 A+B cifti var; BM1/AM1 bunlardan birer tanesi -> +0.397 eV sinif farki DEGILDIR.
+# ortak olcek (BB2 = 0, meV): B+B' 13 yapi 0 ... 385.8 (BT3); A+B 15 yapi 698.3 (AT1) ... 973.1 (AB8); aralik 312.5
